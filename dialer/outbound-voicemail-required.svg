@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" fill="none" role="img" aria-label="A phone call handing off to an outbound voicemail message">
+  <path d="M46 117C35 87 52 50 88 39C122 29 150 39 181 31C218 22 264 40 272 72C280 105 257 130 235 151C210 175 174 181 139 169C103 157 58 149 46 117Z" fill="#F5F6F8"/>
+  <rect x="54" y="53" width="92" height="92" rx="24" fill="#FFFFFF" stroke="#BFC6CF" stroke-width="2"/>
+  <circle cx="100" cy="99" r="32" fill="#EEF2F6" stroke="#303741" stroke-width="2.5"/>
+  <path d="M83 78C79 82 80 92 86 102C92 112 102 120 108 119C113 119 120 113 121 109C122 106 113 100 110 101L104 106C99 104 94 99 91 94L95 88C96 85 87 76 83 78Z" fill="#303741"/>
+  <path d="M146 89C155 89 155 83 164 83C173 83 173 96 182 96C191 96 191 76 200 76" stroke="#768BA2" stroke-width="3" stroke-linecap="round"/>
+  <path d="M146 104C154 104 154 99 162 99C170 99 170 111 178 111C186 111 186 92 194 92C202 92 202 104 210 104" stroke="#A6B2C0" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="198" y="57" width="82" height="96" rx="14" fill="#FFFFFF" stroke="#303741" stroke-width="2.5"/>
+  <rect x="213" y="73" width="52" height="40" rx="10" fill="#EEF2F6"/>
+  <path d="M233 84L246 93L233 102V84Z" fill="#303741"/>
+  <path d="M214 127H258M214 140H244" stroke="#DCE1E6" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="274" cy="146" r="16" fill="#FFFFFF" stroke="#768BA2" stroke-width="2"/>
+  <path d="M266 146L272 152L283 140" stroke="#41638A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43 73C34 86 32 101 36 115" stroke="#C6CDD6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M153 47V59M147 53H159" stroke="#768BA2" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="287" cy="91" r="3" fill="#A6B2C0"/>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+          <path
+            d="M63 113C50 84 63 45 99 34C132 24 161 30 192 24C226 18 258 36 262 66C268 97 249 118 233 139C212 168 178 180 143 169C110 159 77 147 63 113Z"
+            fill="#F5F6F8"
+          ></path>
+        
+          <path
+            d="M83 41L151 33Q162 32 164 43L178 142Q180 153 169 155L101 164Q90 166 88 154L74 55Q72 43 83 41Z"
+            fill="#FFFFFF"
+          ></path>
+          <path
+            d="M83 41L151 33Q162 32 164 43L178 142Q180 153 169 155L101 164Q90 166 88 154L74 55Q72 43 83 41Z"
+            fill="none"
+            stroke="#BFC6CF"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            vector-effect="non-scaling-stroke"
+          ></path>
+        
+          <path d="M91 61L135 55M94 70L122 66" fill="#FFFFFF00"></path>
+          <path
+            d="M91 61L135 55M94 70L122 66"
+            fill="none"
+            stroke="#C6CCD4"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            vector-effect="non-scaling-stroke"
+          ></path>
+        
+          <path d="M98 99L130 95M103 128L130 124" fill="#FFFFFF00"></path>
+          <path
+            d="M98 99L130 95M103 128L130 124"
+            fill="none"
+            stroke="#DCE1E6"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            vector-effect="non-scaling-stroke"
+          ></path>
+        
+          <path
+            d="M221 89C221 117.2 198.2 140 170 140C141.8 140 119 117.2 119 89C119 60.8 141.8 38 170 38C198.2 38 221 60.8 221 89Z"
+            fill="#FFFFFF"
+          ></path>
+          <path
+            d="M221 89C221 117.2 198.2 140 170 140C141.8 140 119 117.2 119 89C119 60.8 141.8 38 170 38C198.2 38 221 60.8 221 89Z"
+            fill="none"
+            stroke="#303741"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            vector-effect="non-scaling-stroke"
+          ></path>
+        
+          <path
+            d="M212 89C212 112.2 193.2 131 170 131C146.8 131 128 112.2 128 89C128 65.8 146.8 47 170 47C193.2 47 212 65.8 212 89Z"
+            fill="#F5F6F8"
+          ></path>
+        
+          <path
+            d="M207.121 124.879L217.021 134.778C219.142 136.899 221.971 134.071 224.799 136.899L245.305 157.406C248.039 160.139 248.039 164.571 245.305 167.305C242.571 170.039 238.139 170.039 235.406 167.305L214.899 146.799C212.071 143.971 214.899 141.142 212.778 139.021L202.879 129.121Z"
+            fill="#303741"
+          ></path>
+        
+          <path d="M223.385 143.971L238.941 159.527" fill="#FFFFFF00"></path>
+          <path
+            d="M223.385 143.971L238.941 159.527"
+            fill="none"
+            stroke="#737D8A"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            vector-effect="non-scaling-stroke"
+          ></path>
+        
+          <path d="M60 130C42 110 40 80 54 57" fill="#FFFFFF00"></path>
+          <path
+            d="M60 130C42 110 40 80 54 57"
+            fill="none"
+            stroke="#C6CDD6"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            vector-effect="non-scaling-stroke"
+          ></path>
+        
+          <path d="M264 113A3 3 0 1 0 258 113A3 3 0 1 0 264 113Z" fill="#A6B2C0"></path>
+        
+          <path
+            d="M157 89H183"
+            fill="none"
+            stroke="#929CA9"
+            stroke-width="4"
+            stroke-linecap="round"
+            vector-effect="non-scaling-stroke"
+          ></path>
+        </svg>
